@@ -12,3 +12,14 @@ Model Selection: You'll want to choose a model architecture that's designed for 
 Training: When you train your model, it will learn to not only classify different types of aircraft but also to predict the bounding boxes around them in the image.
 
 Evaluation: Finally, you'll want to choose an appropriate evaluation metric. For multi-object detection tasks, mean Average Precision (mAP) is often used.
+
+<!-- ghrp:screenshots-start -->
+## Screenshots
+
+> Drawn automatically by the push tool from folder names only — never file contents or data. Repos with their own demo-data scenes show those instead.
+
+![Project map: the folders in this repository (names only, never file contents or data).](docs/screenshots/project-map.svg)
+
+*Project map: the folders in this repository (names only, never file contents or data).*
+
+<!-- ghrp:screenshots-end -->
